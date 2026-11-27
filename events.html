@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EventHub - Events</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h2 class="logo">EventHub</h2>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="events.html">Events</a>
+            <a href="registrations.html">Register / My Registrations</a>
+        </nav>
+    </header>
+
+    <main class="page-section">
+        <h1>Upcoming Events</h1>
+        <p>Search for an event or choose a category.</p>
+
+        <div class="filters">
+            <input type="text" id="search" placeholder="Search event name..." onkeyup="displayEvents()">
+            <select id="category" onchange="displayEvents()">
+                <option value="All">All Categories</option>
+                <option value="Technical Workshop">Technical Workshop</option>
+                <option value="Seminar">Seminar</option>
+                <option value="Coding Competition">Coding Competition</option>
+                <option value="Cultural Event">Cultural Event</option>
+                <option value="Career Development">Career Development</option>
+            </select>
+        </div>
+
+        <div id="eventList" class="event-container"></div>
+        <p id="noEvents" class="message"></p>
+    </main>
+
+    <footer>
+        <p>© 2026 EventHub</p>
+    </footer>
+
+    <script src="js/events.js"></script>
+</body>
+</html>
