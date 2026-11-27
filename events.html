@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>EventHub - Events</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h2>EventHub</h2>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="events.html">Events</a>
+            <a href="registrations.html">My Registrations</a>
+        </nav>
+    </header>
+
+    <section class="event-section">
+
+        <h1>Upcoming Events</h1>
+
+        <!-- Search Box -->
+        <input type="text" id="search"
+        placeholder="Search event name..." onkeyup="displayEvents()">
+
+        <!-- Category Filter -->
+        <select id="category" onchange="displayEvents()">
+
+            <option value="All">All Categories</option>
+            <option value="Technical Workshop">Technical Workshop</option>
+            <option value="Seminar">Seminar</option>
+            <option value="Coding Competition">Coding Competition</option>
+            <option value="Cultural Event">Cultural Event</option>
+            <option value="Career Development">Career Development</option>
+
+        </select>
+
+        <!-- Event Cards -->
+        <div id="eventList" class="event-container"></div>
+
+        <p id="noEvents"></p>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
